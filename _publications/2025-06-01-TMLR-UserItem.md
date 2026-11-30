@@ -5,7 +5,4 @@ collection: publications
 category: supervision
 date: 2025-06-01
 venue: 'Transactions on Machine Learning Research (TMLR)'
-slidesurl: ''
-paperurl: ''
-bibtexurl: ''
 ---

@@ -5,7 +5,4 @@ collection: publications
 category: supervision
 date: 2026-11-01
 venue: 'CIKM 2026'
-slidesurl: ''
-paperurl: ''
-bibtexurl: ''
 ---

@@ -5,7 +5,4 @@ collection: publications
 category: collaboration
 date: 2025-10-14
 venue: 'Technical Report, FINDHR'
-slidesurl: ''
-paperurl: ''
-bibtexurl: ''
 ---
