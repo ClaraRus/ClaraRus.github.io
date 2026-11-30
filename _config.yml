@@ -187,6 +187,11 @@ exclude:
   - Rakefile
   - README
   - tmp
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
   - vendor
 keep_files:
   - .git
