@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Clara Rus"
 title_separator          : "-"
 name                     : &name "Clara Rus"
-description              : &description "PhD Student"
+description              : &description "Clara Rus, researcher at the University of Amsterdam working on trustworthy AI and fairness in information retrieval, ranking and algorithmic hiring."
 url                      : https://clararus.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ClaraRus/ClaraRus.github.io"
@@ -22,6 +22,7 @@ repository               : "ClaraRus/ClaraRus.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
+  name             : *name
   avatar           : "Clara.jpg"
   pronouns         : # example: "she/her"  
   location         : "Amsterdam, NL"
@@ -143,6 +144,9 @@ social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://scholar.google.com/citations?user=kytW95AAAAAJ"
+    - "https://www.linkedin.com/in/clara-rus"
+    - "https://github.com/ClaraRus"
 
 
 # Analytics
