@@ -1,0 +1,11 @@
+@article{fabris2026fair,
+  title={Does fair ranking lead to fair recruitment outcomes? A study of interventions, interfaces, and interactions},
+  author={Fabris, Alessandro and Rus, Clara and Saldivar, Jorge and Gatzioura, Anna and Biega, Asia J. and Castillo, Carlos},
+  journal={Information Processing \& Management},
+  volume={63},
+  number={3},
+  pages={104506},
+  year={2026},
+  publisher={Elsevier},
+  doi={10.1016/j.ipm.2025.104506}
+}

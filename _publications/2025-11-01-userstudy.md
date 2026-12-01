@@ -7,6 +7,7 @@ excerpt: 'Personnel recruitment is increasingly mediated by Applicant Tracking S
 date: 2026-05-01
 venue: 'Information Processing & Management'
 paperurl: 'https://doi.org/10.1016/j.ipm.2025.104506'
+bibtexurl: 'https://clararus.github.io/files/IPM26.txt'
 ---
 
 

@@ -7,4 +7,5 @@ excerpt: 'Ensuring fairness in ranking systems is critical to avoid discriminato
 date: 2026-03-30
 venue: 'ECIR'
 paperurl: 'https://doi.org/10.1007/978-3-032-21324-2_26'
+bibtexurl: 'https://clararus.github.io/files/ECIR26-Intersectional.txt'
 ---

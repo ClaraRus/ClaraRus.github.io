@@ -1,0 +1,10 @@
+@inproceedings{rus2026judiciously,
+  title={Judiciously Reducing Sub-group Comparisons for Learning Intersectional Fair Representations},
+  author={Rus, Clara and Yates, Andrew and de Rijke, Maarten},
+  booktitle={Advances in Information Retrieval: 48th European Conference on Information Retrieval (ECIR 2026)},
+  series={Lecture Notes in Computer Science},
+  pages={319--334},
+  year={2026},
+  publisher={Springer Nature Switzerland},
+  doi={10.1007/978-3-032-21324-2_26}
+}
